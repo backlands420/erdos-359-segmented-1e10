@@ -44,6 +44,7 @@ What the data say (observations only, nothing is proved):
 - OEIS A002048 has a b-file with the first 10,000 terms, so a_k ≤ 39,129. Both programs reproduce it exactly.
 - github.com/1337isnot1337/solved-conjectures, research/erdos-359-macmahon-andrews (December 2026), contains a doubling-rule theorem and checks term by term through 512, at powers of two through 65,536, and on (2^19, 2^20].
 - Erdős Problem a Day: the July 2026 run skipped #359, and no attempts had been submitted as of 24 Dec 2026. MathMining lists no entries for #359. No other GitHub repository or Zenodo record with large-scale values was found.
+- **Correction (24 Dec 2026):** jartox11 had already published a census of the sequence below 2^38, which we missed in our search (pointed out by the Erdős Problem a Day review). Our computation is independent of it and should be read alongside it.
 - **New here:** the exact sequence through 10^10, about 2.5·10^5 times the b-file range, together with the checkpoint tables above.
 
 These searches were made on 24 Dec 2026 (Erdős Problem a Day, MathMining, GitHub repositories and issues, Zenodo, OEIS). They are not a complete literature search.
